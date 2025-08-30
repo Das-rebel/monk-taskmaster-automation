@@ -1,0 +1,67 @@
+{
+  "description": "TaskMaster Automation Configuration",
+  "version": "1.0.0",
+  "orchestration_strategy": "TREEQUEST_OPTIMIZED",
+  "execution_settings": {
+    "max_concurrent_tasks": 5,
+    "batch_size": 3,
+    "task_timeout_minutes": 30,
+    "retry_failed_tasks": true,
+    "max_retries": 2
+  },
+  "analytics_settings": {
+    "enable_analytics": true,
+    "monitoring_interval_seconds": 30,
+    "enable_progress_snapshots": true,
+    "save_detailed_reports": true,
+    "performance_metrics_enabled": true
+  },
+  "treequest_settings": {
+    "optimization_enabled": true,
+    "target_score_threshold": 0.9,
+    "parallel_optimization": true,
+    "adaptive_routing": true
+  },
+  "provider_preferences": {
+    "claude_code": {
+      "priority": 1,
+      "max_context_tokens": 200000,
+      "preferred_for": ["scaling_optimization", "integration_setup", "architecture_design"]
+    },
+    "gpt4": {
+      "priority": 2,
+      "max_context_tokens": 128000,
+      "preferred_for": ["documentation", "validation_testing", "code_review"]
+    },
+    "gemini": {
+      "priority": 3,
+      "max_context_tokens": 1000000,
+      "preferred_for": ["analytics_development", "parallel_processing", "research"]
+    }
+  },
+  "task_classification_settings": {
+    "confidence_threshold": 0.7,
+    "enable_ml_enhancement": true,
+    "context_analysis_depth": "detailed",
+    "dependency_analysis_enabled": true
+  },
+  "logging_settings": {
+    "log_level": "INFO",
+    "log_file": "taskmaster_automation.log",
+    "enable_treequest_logging": true,
+    "log_rotation_enabled": true,
+    "max_log_size_mb": 100
+  },
+  "error_handling": {
+    "continue_on_task_failure": true,
+    "enable_fallback_providers": true,
+    "timeout_handling": "graceful",
+    "error_reporting_enabled": true
+  },
+  "performance_optimization": {
+    "enable_caching": true,
+    "parallel_dependency_resolution": true,
+    "adaptive_batch_sizing": true,
+    "resource_monitoring": true
+  }
+}

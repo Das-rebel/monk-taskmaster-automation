@@ -1,0 +1,36 @@
+# TaskMaster Automation Dependencies
+# Core Python requirements for the automated task processing system
+
+# Async support and core functionality
+pydantic>=2.0.0
+typing-extensions>=4.0.0
+
+# LLM Integration
+litellm>=1.0.0
+
+# HTTP requests and API clients  
+httpx>=0.24.0
+requests>=2.28.0
+
+# Logging and monitoring
+structlog>=22.0.0
+colorlog>=6.0.0
+
+# JSON and configuration
+jsonschema>=4.0.0
+
+# Statistics and analytics
+numpy>=1.21.0
+
+# Development and testing
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
+
+# Optional: Enhanced features
+# Uncomment these for additional capabilities:
+# openai>=1.0.0          # Direct OpenAI API access
+# anthropic>=0.3.0       # Direct Anthropic API access  
+# google-generativeai>=0.3.0  # Direct Google AI access
+
+# Note: API keys must be configured as environment variables:
+# ANTHROPIC_API_KEY, OPENAI_API_KEY, GOOGLE_API_KEY, PERPLEXITY_API_KEY
